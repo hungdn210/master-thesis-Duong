@@ -1,0 +1,36 @@
+{
+  "results_dir": "results/research_horizon_ensemble_main",
+  "censoring": "naive",
+  "winners": {
+    "1": [
+      "catboost",
+      "raw_ratios"
+    ],
+    "2": [
+      "catboost",
+      "raw"
+    ],
+    "3": [
+      "gradient_boosting",
+      "raw_ratios_temporal_industry"
+    ],
+    "4": [
+      "gradient_boosting",
+      "raw_ratios_temporal_industry"
+    ],
+    "5": [
+      "catboost",
+      "raw_ratios_temporal_industry"
+    ]
+  },
+  "alphas": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "runs": 10,
+  "estimators": 100,
+  "seed": 42,
+  "generated_at": "2026-07-26T22:14:27"
+}

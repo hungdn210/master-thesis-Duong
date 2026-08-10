@@ -1,0 +1,36 @@
+{
+  "results_dir": "results/research_censoring_aware",
+  "censoring": "aware",
+  "winners": {
+    "1": [
+      "catboost",
+      "full_macro"
+    ],
+    "2": [
+      "catboost",
+      "raw_ratios_temporal"
+    ],
+    "3": [
+      "gradient_boosting",
+      "full_macro"
+    ],
+    "4": [
+      "gradient_boosting",
+      "full_macro"
+    ],
+    "5": [
+      "gradient_boosting",
+      "raw_ratios_temporal"
+    ]
+  },
+  "alphas": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "runs": 10,
+  "estimators": 100,
+  "seed": 42,
+  "generated_at": "2026-07-26T22:16:57"
+}

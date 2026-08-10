@@ -1,0 +1,46 @@
+{
+  "data": "american_bankruptcy_clean.csv",
+  "estimators": 100,
+  "label_strategy": "event",
+  "models": [
+    "svm",
+    "ann",
+    "logistic_regression",
+    "adaboost",
+    "random_forest",
+    "gradient_boosting",
+    "xgboost",
+    "decision_tree",
+    "extra_tree",
+    "extra_trees",
+    "bagging_tree",
+    "hist_gradient_boosting",
+    "knn_5",
+    "gaussian_nb",
+    "lda",
+    "qda",
+    "ridge_classifier",
+    "sgd_log_loss",
+    "sgd_hinge",
+    "linear_svm"
+  ],
+  "progress_every": 5,
+  "resume": false,
+  "runs": 10,
+  "seed": 42,
+  "split_basis": "prediction_year",
+  "t1_windows": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "t2_target": "exact",
+  "t2_windows": [
+    2,
+    3,
+    4,
+    5
+  ]
+}

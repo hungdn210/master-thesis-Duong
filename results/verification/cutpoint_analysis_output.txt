@@ -1,0 +1,50 @@
+Total rows: 78682
+Columns: ['company_name', 'status_label', 'year', 'X1', 'X2', 'X3', 'X4', 'X5', 'X6', 'X7']
+status_label unique: <StringArray>
+['alive', 'failed']
+Length: 2, dtype: str
+Num failed companies: 609
+
+--- Counts per offset (valid row + >=5yr continuous history ending at/before cutpoint) ---
+offset=0: 476 companies qualify
+offset=1: 430 companies qualify
+offset=2: 359 companies qualify
+offset=3: 308 companies qualify
+offset=4: 255 companies qualify
+
+Cumulative unique companies (offsets 0-3, any qualifies): 480
+Total (company, cutpoint) positive instances at offsets 0-3 combined: 1573
+Per-offset counts (0-3): {0: 476, 1: 430, 2: 359, 3: 308}
+
+offset=0 qualifiers: 476
+Qualify at offset=0 but NOT at offset=3: 172
+Qualify at both offset=0 and offset=3: 304
+
+Sanity: total rows in full dataset: 78682
+Sanity: total rows belonging to failed companies: 5220
+
+Distribution of continuous history length ending at y_fail (offset=0):
+cont_len_at_fail
+1     15
+2     30
+3     50
+4     38
+5     46
+6     71
+7     55
+8     56
+9     57
+10    40
+11    23
+12    28
+13    13
+14    14
+15    15
+16    13
+17     9
+18    10
+19    13
+20    13
+Name: count, dtype: int64
+
+cont_len_at_fail >= 5 count: 476

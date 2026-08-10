@@ -1,0 +1,19 @@
+# Deep sequence-model environment (LSTM / GRU / iTransformer).
+#
+# PyTorch publishes no wheels for this machine's interpreter (Intel macOS +
+# Python 3.13), so the deep models run in a SEPARATE conda environment. The main
+# torch-free pipeline in requirements.txt is unaffected.
+#
+# Create the environment (osx-64 PyTorch build via the pytorch channel):
+#
+#   conda create -y -n bankruptcy_seq python=3.11 pytorch=2.2.2 pandas \
+#     numpy scikit-learn matplotlib -c pytorch
+#   conda install -y -n bankruptcy_seq "numpy<2"   # torch 2.2.2 needs numpy 1.x
+#
+# Pinned versions actually used:
+python==3.11
+torch==2.2.2
+numpy==1.26.4
+pandas
+scikit-learn
+matplotlib

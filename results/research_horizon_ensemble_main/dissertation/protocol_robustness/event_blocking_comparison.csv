@@ -1,0 +1,6 @@
+horizon,aware_model,aware_block,aware_test_roc_auc,aware_test_ap_lift,aware_test_positive,blocked_model,blocked_block,blocked_test_roc_auc,blocked_test_ap_lift,blocked_test_positive,blocked_minus_aware_roc
+1,catboost,full_macro,0.8255403888481292,5.868713751905781,116.0,catboost,full_macro,0.8255403888481292,5.868713751905781,116.0,0.0
+2,catboost,raw_ratios_temporal,0.8107392463282934,4.664124773241475,236.0,catboost,raw_ratios_temporal,0.8046302902777202,4.411965368359386,208.0,-0.0061089560505732665
+3,gradient_boosting,full_macro,0.7891143821321103,3.513833223560406,349.0,gradient_boosting,full_macro,0.7637944967277782,2.761573893615912,267.0,-0.025319885404332054
+4,gradient_boosting,full_macro,0.7877312425085148,3.5561320387414708,448.0,logistic_regression,full_macro,0.6682116457375528,1.931599210634012,290.0,-0.11951959677096202
+5,gradient_boosting,raw_ratios_temporal,0.7520776161580582,2.905442197015798,544.0,catboost,full_macro,0.698663777742096,2.0369451997608072,278.0,-0.053413838415962256

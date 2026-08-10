@@ -1,0 +1,2 @@
+model,horizon,feature_block,base_value,mean_predicted_risk_sample
+catboost,1,full_macro,0.30436227911027985,0.39280240227751656

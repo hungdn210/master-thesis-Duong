@@ -1,0 +1,11 @@
+item,value
+rows,78682
+columns_original_plus_derived,28
+companies,8971
+failed_companies,609
+static_failed_rows,5220
+event_1y_rows,609
+feature_year_min,1999
+feature_year_max,2018
+missing_raw_features,0
+paper_table1_bankrupt_counts_match,True

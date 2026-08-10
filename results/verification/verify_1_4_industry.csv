@@ -1,0 +1,11 @@
+div,name,row_level_pct,firm_level_pct,total_firms,failed_firms,total_rows
+J,Public Administration,38.46,25.0,4,1,13
+B,Mining,18.11,16.27,510,83,4181
+G,Retail Trade,10.34,11.42,613,70,5695
+E,Transport & Utilities,8.9,8.55,784,67,7203
+D,Manufacturing,5.83,6.59,4100,270,38384
+F,Wholesale Trade,5.51,4.87,349,17,2939
+H,Finance & Insurance,4.9,4.84,289,14,2060
+A,Agriculture,3.85,4.26,47,2,338
+I,Services,4.11,3.76,2205,83,17148
+C,Construction,1.53,2.86,70,2,721

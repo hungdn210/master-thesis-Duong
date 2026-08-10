@@ -1,0 +1,6 @@
+horizon,model,block,top1_recall,top1_lift,top5_recall,top5_lift,top10_recall,top10_lift,pr_auc,brier,ece
+1,catboost,raw_ratios,0.091,9.11,0.33,6.59,0.492,4.92,0.0449,0.00872,0.00225
+2,catboost,raw,0.063,6.24,0.236,4.72,0.403,4.03,0.0627,0.01667,0.00334
+3,hist_gradient_boosting,full_macro,0.055,5.47,0.208,4.16,0.338,3.38,0.074,0.02417,0.00821
+4,hist_gradient_boosting,full_macro,0.05,4.95,0.188,3.76,0.31,3.1,0.0828,0.03336,0.03073
+5,gradient_boosting,raw_ratios_temporal_industry,0.038,3.78,0.15,3.0,0.278,2.78,0.0844,0.03694,0.01437

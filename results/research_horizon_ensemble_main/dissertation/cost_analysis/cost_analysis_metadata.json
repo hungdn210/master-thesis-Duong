@@ -1,0 +1,39 @@
+{
+  "results_dir": "results/research_horizon_ensemble_main",
+  "data": "data/raw/american_bankruptcy_clean.csv",
+  "censoring": "naive",
+  "winners": {
+    "1": [
+      "catboost",
+      "raw_ratios"
+    ],
+    "2": [
+      "catboost",
+      "raw"
+    ],
+    "3": [
+      "gradient_boosting",
+      "raw_ratios_temporal_industry"
+    ],
+    "4": [
+      "gradient_boosting",
+      "raw_ratios_temporal_industry"
+    ],
+    "5": [
+      "catboost",
+      "raw_ratios_temporal_industry"
+    ]
+  },
+  "runs": 10,
+  "estimators": 100,
+  "seed": 42,
+  "fn_cost_ratios": [
+    5.0,
+    10.0,
+    25.0,
+    50.0,
+    100.0
+  ],
+  "headline_fn_cost": 10.0,
+  "generated_at": "2026-07-26T22:12:30"
+}

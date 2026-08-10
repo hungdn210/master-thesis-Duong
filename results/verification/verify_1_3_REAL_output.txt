@@ -1,0 +1,9 @@
+loaded df: (78682, 26) | unique companies: 8971 | failed companies: 609
+
+W=5: valid rows=46051  positive rows(event)=476
+   A) failed companies with >=1 valid row  = 488
+   B) failed companies whose EVENT row valid = 476   (== #positive rows if 1/firm)
+
+W=8: valid rows=30406  positive rows(event)=304
+   A) failed companies with >=1 valid row  = 312
+   B) failed companies whose EVENT row valid = 304   (== #positive rows if 1/firm)

@@ -1,0 +1,18 @@
+{
+  "actual_model_rows": 1250,
+  "all_model_rows_complete": true,
+  "calibration_curve_points_file_exists": true,
+  "calibrator_kind_counts": {
+    "isotonic": 1250
+  },
+  "calibrator_minmax_share": 0.0,
+  "effective_label_horizon_windows": 5,
+  "expected_model_rows": 1250,
+  "paper_table1_bankrupt_counts_match": true,
+  "runs_per_model_window_max": 10,
+  "runs_per_model_window_min": 10,
+  "shap_global_importance_file_exists": true,
+  "test_pr_auc_nan": 0,
+  "test_topk_metric_nan": 0,
+  "validation_pr_auc_nan": 0
+}

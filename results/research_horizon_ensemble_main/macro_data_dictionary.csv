@@ -1,0 +1,10 @@
+series_id,description,source
+GDPC1,Real GDP,Federal Reserve Economic Data (FRED)
+UNRATE,Unemployment rate,Federal Reserve Economic Data (FRED)
+CPIAUCSL,Consumer Price Index,Federal Reserve Economic Data (FRED)
+FEDFUNDS,Effective federal funds rate,Federal Reserve Economic Data (FRED)
+T10Y2Y,10-year minus 2-year Treasury spread,Federal Reserve Economic Data (FRED)
+AAA,Moody's seasoned AAA corporate bond yield,Federal Reserve Economic Data (FRED)
+BAA,Moody's seasoned BAA corporate bond yield,Federal Reserve Economic Data (FRED)
+USREC,NBER recession indicator,Federal Reserve Economic Data (FRED)
+INDPRO,Industrial production index,Federal Reserve Economic Data (FRED)

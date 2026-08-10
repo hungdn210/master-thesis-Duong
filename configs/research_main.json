@@ -1,0 +1,14 @@
+{
+  "description": "Development-scale dissertation benchmark.",
+  "command": "run",
+  "data": "data/raw/american_bankruptcy_clean.csv",
+  "models": "research20",
+  "feature_blocks": "raw,raw_ratios,raw_ratios_temporal,raw_ratios_temporal_industry,full_macro",
+  "label_strategies": "main",
+  "horizons": "1,2,3,4,5",
+  "runs": 10,
+  "estimators": 100,
+  "output_dir": "results/research_horizon_ensemble_main",
+  "n_jobs": 4
+}
+

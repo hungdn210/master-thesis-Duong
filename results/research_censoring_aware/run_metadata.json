@@ -1,0 +1,37 @@
+{
+  "data": "data/raw/american_bankruptcy_clean.csv",
+  "output_dir": "results/research_censoring_aware",
+  "models": [
+    "catboost",
+    "random_forest",
+    "hist_gradient_boosting",
+    "gradient_boosting",
+    "logistic_regression"
+  ],
+  "feature_blocks": [
+    "raw",
+    "raw_ratios",
+    "raw_ratios_temporal",
+    "raw_ratios_temporal_industry",
+    "full_macro"
+  ],
+  "label_strategies": [
+    "within_horizon"
+  ],
+  "horizons": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "runs": 10,
+  "estimators": 100,
+  "seed": 42,
+  "max_ensemble_models": 7,
+  "diversity_corr_threshold": 0.98,
+  "false_negative_cost": 10.0,
+  "generated_at": "2026-07-26T17:12:57",
+  "censoring": "aware",
+  "note": "Affected feature blocks re-run 2026-07-26 after the year-indexed temporal-feature fix; raw/raw_ratios rows retained from the original run."
+}

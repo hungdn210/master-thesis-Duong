@@ -1,0 +1,42 @@
+=== STAGE 1: conformal on main ===
+[conformal h=1] refitting catboost on raw_ratios x 10 runs
+[conformal h=2] refitting catboost on raw x 10 runs
+[conformal h=3] refitting hist_gradient_boosting on full_macro x 10 runs
+[conformal h=4] refitting hist_gradient_boosting on full_macro x 10 runs
+[conformal h=5] refitting gradient_boosting on raw_ratios_temporal_industry x 10 runs
+Saved conformal analysis to results/research_horizon_ensemble_main/dissertation/conformal
+=== STAGE 2: conformal on aware ===
+[conformal h=1] refitting catboost on full_macro x 10 runs
+[conformal h=2] refitting catboost on raw_ratios_temporal_industry x 10 runs
+[conformal h=3] refitting gradient_boosting on full_macro x 10 runs
+[conformal h=4] refitting gradient_boosting on raw_ratios_temporal_industry x 10 runs
+[conformal h=5] refitting gradient_boosting on raw_ratios_temporal_industry x 10 runs
+Saved conformal analysis to results/research_censoring_aware/dissertation/conformal
+=== STAGE 3: walk-forward on main ===
+[walk-forward h=1] frozen catboost/raw_ratios
+[walk-forward h=1] refreshed for 2015 (train<= 2012)
+[walk-forward h=1] refreshed for 2016 (train<= 2013)
+[walk-forward h=1] refreshed for 2017 (train<= 2014)
+[walk-forward h=1] refreshed for 2018 (train<= 2015)
+[walk-forward h=2] frozen catboost/raw
+[walk-forward h=2] refreshed for 2015 (train<= 2012)
+[walk-forward h=2] refreshed for 2016 (train<= 2013)
+[walk-forward h=2] refreshed for 2017 (train<= 2014)
+[walk-forward h=2] refreshed for 2018 (train<= 2015)
+[walk-forward h=3] frozen hist_gradient_boosting/full_macro
+[walk-forward h=3] refreshed for 2015 (train<= 2012)
+[walk-forward h=3] refreshed for 2016 (train<= 2013)
+[walk-forward h=3] refreshed for 2017 (train<= 2014)
+[walk-forward h=3] refreshed for 2018 (train<= 2015)
+[walk-forward h=4] frozen hist_gradient_boosting/full_macro
+[walk-forward h=4] refreshed for 2015 (train<= 2012)
+[walk-forward h=4] refreshed for 2016 (train<= 2013)
+[walk-forward h=4] refreshed for 2017 (train<= 2014)
+[walk-forward h=4] refreshed for 2018 (train<= 2015)
+[walk-forward h=5] frozen gradient_boosting/raw_ratios_temporal_industry
+[walk-forward h=5] refreshed for 2015 (train<= 2012)
+[walk-forward h=5] refreshed for 2016 (train<= 2013)
+[walk-forward h=5] refreshed for 2017 (train<= 2014)
+[walk-forward h=5] refreshed for 2018 (train<= 2015)
+Saved walk-forward analysis to results/research_horizon_ensemble_main/dissertation/walk_forward
+=== ALL STAGES DONE ===

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bankruptcy-research"
+version = "0.1.0"
+description = "Horizon-aware selective ensemble bankruptcy early-warning research pipeline."
+requires-python = ">=3.11"
+dependencies = [
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "scikit-learn>=1.4",
+  "scipy>=1.11",
+  "xgboost>=2.0",
+  "matplotlib>=3.8",
+  "lightgbm>=4.0",
+  "catboost>=1.2",
+  "shap>=0.45",
+]
+
+[project.scripts]
+bankruptcy-research = "bankruptcy_research.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,54 @@
+{
+  "expected_all_runs_rows": 1800,
+  "actual_all_runs_rows": 1800,
+  "expected_summary_rows": 180,
+  "actual_validation_summary_rows": 180,
+  "actual_selected_rows": 180,
+  "all_runs_complete": true,
+  "summary_complete": true,
+  "validation_auc_nan": 0,
+  "test_auc_nan": 0,
+  "models": [
+    "svm",
+    "ann",
+    "logistic_regression",
+    "adaboost",
+    "random_forest",
+    "gradient_boosting",
+    "xgboost",
+    "decision_tree",
+    "extra_tree",
+    "extra_trees",
+    "bagging_tree",
+    "hist_gradient_boosting",
+    "knn_5",
+    "gaussian_nb",
+    "lda",
+    "qda",
+    "ridge_classifier",
+    "sgd_log_loss",
+    "sgd_hinge",
+    "linear_svm"
+  ],
+  "tasks": [
+    "T1",
+    "T2"
+  ],
+  "windows_by_task": {
+    "T1": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "T2": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "runs_per_model_window_min": 10,
+  "runs_per_model_window_max": 10
+}

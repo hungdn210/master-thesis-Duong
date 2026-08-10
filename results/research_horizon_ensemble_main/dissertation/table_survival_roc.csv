@@ -1,0 +1,6 @@
+survival_model,h1,h2,h3,h4,h5,mean
+random_forest,0.819,0.811,0.798,0.78,0.763,0.794
+hist_gradient_boosting,0.812,0.808,0.792,0.776,0.761,0.79
+gradient_boosting,0.811,0.804,0.787,0.773,0.754,0.786
+elastic_net_logistic,0.763,0.756,0.744,0.731,0.718,0.742
+logistic_regression,0.763,0.755,0.744,0.729,0.717,0.741

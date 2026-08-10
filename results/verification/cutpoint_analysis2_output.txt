@@ -1,0 +1,9 @@
+Total valid T1 window=5 rows: 46051
+Total positive labels (event, offset=0/basis=last year before failure): 476
+
+offset=0 (end_year==Y_fail) valid 5-yr-window rows, failed companies: 476
+offset=0: 476 companies have valid 5yr window ending at Y_fail-0
+offset=1: 430 companies have valid 5yr window ending at Y_fail-1
+offset=2: 359 companies have valid 5yr window ending at Y_fail-2
+offset=3: 308 companies have valid 5yr window ending at Y_fail-3
+offset=4: 255 companies have valid 5yr window ending at Y_fail-4

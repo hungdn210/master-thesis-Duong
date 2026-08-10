@@ -1,0 +1,501 @@
+[within_horizon h=1 block=raw] run 1/10
+[within_horizon h=1 block=raw] run 2/10
+[within_horizon h=1 block=raw] run 3/10
+[within_horizon h=1 block=raw] run 4/10
+[within_horizon h=1 block=raw] run 5/10
+[within_horizon h=1 block=raw] run 6/10
+[within_horizon h=1 block=raw] run 7/10
+[within_horizon h=1 block=raw] run 8/10
+[within_horizon h=1 block=raw] run 9/10
+[within_horizon h=1 block=raw] run 10/10
+[within_horizon h=1 block=raw_ratios] run 1/10
+[within_horizon h=1 block=raw_ratios] run 2/10
+[within_horizon h=1 block=raw_ratios] run 3/10
+[within_horizon h=1 block=raw_ratios] run 4/10
+[within_horizon h=1 block=raw_ratios] run 5/10
+[within_horizon h=1 block=raw_ratios] run 6/10
+[within_horizon h=1 block=raw_ratios] run 7/10
+[within_horizon h=1 block=raw_ratios] run 8/10
+[within_horizon h=1 block=raw_ratios] run 9/10
+[within_horizon h=1 block=raw_ratios] run 10/10
+[within_horizon h=1 block=raw_ratios_temporal] run 1/10
+[within_horizon h=1 block=raw_ratios_temporal] run 2/10
+[within_horizon h=1 block=raw_ratios_temporal] run 3/10
+[within_horizon h=1 block=raw_ratios_temporal] run 4/10
+[within_horizon h=1 block=raw_ratios_temporal] run 5/10
+[within_horizon h=1 block=raw_ratios_temporal] run 6/10
+[within_horizon h=1 block=raw_ratios_temporal] run 7/10
+[within_horizon h=1 block=raw_ratios_temporal] run 8/10
+[within_horizon h=1 block=raw_ratios_temporal] run 9/10
+[within_horizon h=1 block=raw_ratios_temporal] run 10/10
+[within_horizon h=1 block=raw_ratios_temporal_industry] run 1/10
+[within_horizon h=1 block=raw_ratios_temporal_industry] run 2/10
+[within_horizon h=1 block=raw_ratios_temporal_industry] run 3/10
+[within_horizon h=1 block=raw_ratios_temporal_industry] run 4/10
+[within_horizon h=1 block=raw_ratios_temporal_industry] run 5/10
+[within_horizon h=1 block=raw_ratios_temporal_industry] run 6/10
+[within_horizon h=1 block=raw_ratios_temporal_industry] run 7/10
+[within_horizon h=1 block=raw_ratios_temporal_industry] run 8/10
+[within_horizon h=1 block=raw_ratios_temporal_industry] run 9/10
+[within_horizon h=1 block=raw_ratios_temporal_industry] run 10/10
+[within_horizon h=1 block=full_macro] run 1/10
+[within_horizon h=1 block=full_macro] run 2/10
+[within_horizon h=1 block=full_macro] run 3/10
+[within_horizon h=1 block=full_macro] run 4/10
+[within_horizon h=1 block=full_macro] run 5/10
+[within_horizon h=1 block=full_macro] run 6/10
+[within_horizon h=1 block=full_macro] run 7/10
+[within_horizon h=1 block=full_macro] run 8/10
+[within_horizon h=1 block=full_macro] run 9/10
+[within_horizon h=1 block=full_macro] run 10/10
+[within_horizon h=2 block=raw] run 1/10
+[within_horizon h=2 block=raw] run 2/10
+[within_horizon h=2 block=raw] run 3/10
+[within_horizon h=2 block=raw] run 4/10
+[within_horizon h=2 block=raw] run 5/10
+[within_horizon h=2 block=raw] run 6/10
+[within_horizon h=2 block=raw] run 7/10
+[within_horizon h=2 block=raw] run 8/10
+[within_horizon h=2 block=raw] run 9/10
+[within_horizon h=2 block=raw] run 10/10
+[within_horizon h=2 block=raw_ratios] run 1/10
+[within_horizon h=2 block=raw_ratios] run 2/10
+[within_horizon h=2 block=raw_ratios] run 3/10
+[within_horizon h=2 block=raw_ratios] run 4/10
+[within_horizon h=2 block=raw_ratios] run 5/10
+[within_horizon h=2 block=raw_ratios] run 6/10
+[within_horizon h=2 block=raw_ratios] run 7/10
+[within_horizon h=2 block=raw_ratios] run 8/10
+[within_horizon h=2 block=raw_ratios] run 9/10
+[within_horizon h=2 block=raw_ratios] run 10/10
+[within_horizon h=2 block=raw_ratios_temporal] run 1/10
+[within_horizon h=2 block=raw_ratios_temporal] run 2/10
+[within_horizon h=2 block=raw_ratios_temporal] run 3/10
+[within_horizon h=2 block=raw_ratios_temporal] run 4/10
+[within_horizon h=2 block=raw_ratios_temporal] run 5/10
+[within_horizon h=2 block=raw_ratios_temporal] run 6/10
+[within_horizon h=2 block=raw_ratios_temporal] run 7/10
+[within_horizon h=2 block=raw_ratios_temporal] run 8/10
+[within_horizon h=2 block=raw_ratios_temporal] run 9/10
+[within_horizon h=2 block=raw_ratios_temporal] run 10/10
+[within_horizon h=2 block=raw_ratios_temporal_industry] run 1/10
+[within_horizon h=2 block=raw_ratios_temporal_industry] run 2/10
+[within_horizon h=2 block=raw_ratios_temporal_industry] run 3/10
+[within_horizon h=2 block=raw_ratios_temporal_industry] run 4/10
+[within_horizon h=2 block=raw_ratios_temporal_industry] run 5/10
+[within_horizon h=2 block=raw_ratios_temporal_industry] run 6/10
+[within_horizon h=2 block=raw_ratios_temporal_industry] run 7/10
+[within_horizon h=2 block=raw_ratios_temporal_industry] run 8/10
+[within_horizon h=2 block=raw_ratios_temporal_industry] run 9/10
+[within_horizon h=2 block=raw_ratios_temporal_industry] run 10/10
+[within_horizon h=2 block=full_macro] run 1/10
+[within_horizon h=2 block=full_macro] run 2/10
+[within_horizon h=2 block=full_macro] run 3/10
+[within_horizon h=2 block=full_macro] run 4/10
+[within_horizon h=2 block=full_macro] run 5/10
+[within_horizon h=2 block=full_macro] run 6/10
+[within_horizon h=2 block=full_macro] run 7/10
+[within_horizon h=2 block=full_macro] run 8/10
+[within_horizon h=2 block=full_macro] run 9/10
+[within_horizon h=2 block=full_macro] run 10/10
+[within_horizon h=3 block=raw] run 1/10
+[within_horizon h=3 block=raw] run 2/10
+[within_horizon h=3 block=raw] run 3/10
+[within_horizon h=3 block=raw] run 4/10
+[within_horizon h=3 block=raw] run 5/10
+[within_horizon h=3 block=raw] run 6/10
+[within_horizon h=3 block=raw] run 7/10
+[within_horizon h=3 block=raw] run 8/10
+[within_horizon h=3 block=raw] run 9/10
+[within_horizon h=3 block=raw] run 10/10
+[within_horizon h=3 block=raw_ratios] run 1/10
+[within_horizon h=3 block=raw_ratios] run 2/10
+[within_horizon h=3 block=raw_ratios] run 3/10
+[within_horizon h=3 block=raw_ratios] run 4/10
+[within_horizon h=3 block=raw_ratios] run 5/10
+[within_horizon h=3 block=raw_ratios] run 6/10
+[within_horizon h=3 block=raw_ratios] run 7/10
+[within_horizon h=3 block=raw_ratios] run 8/10
+[within_horizon h=3 block=raw_ratios] run 9/10
+[within_horizon h=3 block=raw_ratios] run 10/10
+[within_horizon h=3 block=raw_ratios_temporal] run 1/10
+[within_horizon h=3 block=raw_ratios_temporal] run 2/10
+[within_horizon h=3 block=raw_ratios_temporal] run 3/10
+[within_horizon h=3 block=raw_ratios_temporal] run 4/10
+[within_horizon h=3 block=raw_ratios_temporal] run 5/10
+[within_horizon h=3 block=raw_ratios_temporal] run 6/10
+[within_horizon h=3 block=raw_ratios_temporal] run 7/10
+[within_horizon h=3 block=raw_ratios_temporal] run 8/10
+[within_horizon h=3 block=raw_ratios_temporal] run 9/10
+[within_horizon h=3 block=raw_ratios_temporal] run 10/10
+[within_horizon h=3 block=raw_ratios_temporal_industry] run 1/10
+[within_horizon h=3 block=raw_ratios_temporal_industry] run 2/10
+[within_horizon h=3 block=raw_ratios_temporal_industry] run 3/10
+[within_horizon h=3 block=raw_ratios_temporal_industry] run 4/10
+[within_horizon h=3 block=raw_ratios_temporal_industry] run 5/10
+[within_horizon h=3 block=raw_ratios_temporal_industry] run 6/10
+[within_horizon h=3 block=raw_ratios_temporal_industry] run 7/10
+[within_horizon h=3 block=raw_ratios_temporal_industry] run 8/10
+[within_horizon h=3 block=raw_ratios_temporal_industry] run 9/10
+[within_horizon h=3 block=raw_ratios_temporal_industry] run 10/10
+[within_horizon h=3 block=full_macro] run 1/10
+[within_horizon h=3 block=full_macro] run 2/10
+[within_horizon h=3 block=full_macro] run 3/10
+[within_horizon h=3 block=full_macro] run 4/10
+[within_horizon h=3 block=full_macro] run 5/10
+[within_horizon h=3 block=full_macro] run 6/10
+[within_horizon h=3 block=full_macro] run 7/10
+[within_horizon h=3 block=full_macro] run 8/10
+[within_horizon h=3 block=full_macro] run 9/10
+[within_horizon h=3 block=full_macro] run 10/10
+[within_horizon h=4 block=raw] run 1/10
+[within_horizon h=4 block=raw] run 2/10
+[within_horizon h=4 block=raw] run 3/10
+[within_horizon h=4 block=raw] run 4/10
+[within_horizon h=4 block=raw] run 5/10
+[within_horizon h=4 block=raw] run 6/10
+[within_horizon h=4 block=raw] run 7/10
+[within_horizon h=4 block=raw] run 8/10
+[within_horizon h=4 block=raw] run 9/10
+[within_horizon h=4 block=raw] run 10/10
+[within_horizon h=4 block=raw_ratios] run 1/10
+[within_horizon h=4 block=raw_ratios] run 2/10
+[within_horizon h=4 block=raw_ratios] run 3/10
+[within_horizon h=4 block=raw_ratios] run 4/10
+[within_horizon h=4 block=raw_ratios] run 5/10
+[within_horizon h=4 block=raw_ratios] run 6/10
+[within_horizon h=4 block=raw_ratios] run 7/10
+[within_horizon h=4 block=raw_ratios] run 8/10
+[within_horizon h=4 block=raw_ratios] run 9/10
+[within_horizon h=4 block=raw_ratios] run 10/10
+[within_horizon h=4 block=raw_ratios_temporal] run 1/10
+[within_horizon h=4 block=raw_ratios_temporal] run 2/10
+[within_horizon h=4 block=raw_ratios_temporal] run 3/10
+[within_horizon h=4 block=raw_ratios_temporal] run 4/10
+[within_horizon h=4 block=raw_ratios_temporal] run 5/10
+[within_horizon h=4 block=raw_ratios_temporal] run 6/10
+[within_horizon h=4 block=raw_ratios_temporal] run 7/10
+[within_horizon h=4 block=raw_ratios_temporal] run 8/10
+[within_horizon h=4 block=raw_ratios_temporal] run 9/10
+[within_horizon h=4 block=raw_ratios_temporal] run 10/10
+[within_horizon h=4 block=raw_ratios_temporal_industry] run 1/10
+[within_horizon h=4 block=raw_ratios_temporal_industry] run 2/10
+[within_horizon h=4 block=raw_ratios_temporal_industry] run 3/10
+[within_horizon h=4 block=raw_ratios_temporal_industry] run 4/10
+[within_horizon h=4 block=raw_ratios_temporal_industry] run 5/10
+[within_horizon h=4 block=raw_ratios_temporal_industry] run 6/10
+[within_horizon h=4 block=raw_ratios_temporal_industry] run 7/10
+[within_horizon h=4 block=raw_ratios_temporal_industry] run 8/10
+[within_horizon h=4 block=raw_ratios_temporal_industry] run 9/10
+[within_horizon h=4 block=raw_ratios_temporal_industry] run 10/10
+[within_horizon h=4 block=full_macro] run 1/10
+[within_horizon h=4 block=full_macro] run 2/10
+[within_horizon h=4 block=full_macro] run 3/10
+[within_horizon h=4 block=full_macro] run 4/10
+[within_horizon h=4 block=full_macro] run 5/10
+[within_horizon h=4 block=full_macro] run 6/10
+[within_horizon h=4 block=full_macro] run 7/10
+[within_horizon h=4 block=full_macro] run 8/10
+[within_horizon h=4 block=full_macro] run 9/10
+[within_horizon h=4 block=full_macro] run 10/10
+[within_horizon h=5 block=raw] run 1/10
+[within_horizon h=5 block=raw] run 2/10
+[within_horizon h=5 block=raw] run 3/10
+[within_horizon h=5 block=raw] run 4/10
+[within_horizon h=5 block=raw] run 5/10
+[within_horizon h=5 block=raw] run 6/10
+[within_horizon h=5 block=raw] run 7/10
+[within_horizon h=5 block=raw] run 8/10
+[within_horizon h=5 block=raw] run 9/10
+[within_horizon h=5 block=raw] run 10/10
+[within_horizon h=5 block=raw_ratios] run 1/10
+[within_horizon h=5 block=raw_ratios] run 2/10
+[within_horizon h=5 block=raw_ratios] run 3/10
+[within_horizon h=5 block=raw_ratios] run 4/10
+[within_horizon h=5 block=raw_ratios] run 5/10
+[within_horizon h=5 block=raw_ratios] run 6/10
+[within_horizon h=5 block=raw_ratios] run 7/10
+[within_horizon h=5 block=raw_ratios] run 8/10
+[within_horizon h=5 block=raw_ratios] run 9/10
+[within_horizon h=5 block=raw_ratios] run 10/10
+[within_horizon h=5 block=raw_ratios_temporal] run 1/10
+[within_horizon h=5 block=raw_ratios_temporal] run 2/10
+[within_horizon h=5 block=raw_ratios_temporal] run 3/10
+[within_horizon h=5 block=raw_ratios_temporal] run 4/10
+[within_horizon h=5 block=raw_ratios_temporal] run 5/10
+[within_horizon h=5 block=raw_ratios_temporal] run 6/10
+[within_horizon h=5 block=raw_ratios_temporal] run 7/10
+[within_horizon h=5 block=raw_ratios_temporal] run 8/10
+[within_horizon h=5 block=raw_ratios_temporal] run 9/10
+[within_horizon h=5 block=raw_ratios_temporal] run 10/10
+[within_horizon h=5 block=raw_ratios_temporal_industry] run 1/10
+[within_horizon h=5 block=raw_ratios_temporal_industry] run 2/10
+[within_horizon h=5 block=raw_ratios_temporal_industry] run 3/10
+[within_horizon h=5 block=raw_ratios_temporal_industry] run 4/10
+[within_horizon h=5 block=raw_ratios_temporal_industry] run 5/10
+[within_horizon h=5 block=raw_ratios_temporal_industry] run 6/10
+[within_horizon h=5 block=raw_ratios_temporal_industry] run 7/10
+[within_horizon h=5 block=raw_ratios_temporal_industry] run 8/10
+[within_horizon h=5 block=raw_ratios_temporal_industry] run 9/10
+[within_horizon h=5 block=raw_ratios_temporal_industry] run 10/10
+[within_horizon h=5 block=full_macro] run 1/10
+[within_horizon h=5 block=full_macro] run 2/10
+[within_horizon h=5 block=full_macro] run 3/10
+[within_horizon h=5 block=full_macro] run 4/10
+[within_horizon h=5 block=full_macro] run 5/10
+[within_horizon h=5 block=full_macro] run 6/10
+[within_horizon h=5 block=full_macro] run 7/10
+[within_horizon h=5 block=full_macro] run 8/10
+[within_horizon h=5 block=full_macro] run 9/10
+[within_horizon h=5 block=full_macro] run 10/10
+Background dataset has 200 samples but max_samples=100. Subsampling to 100 samples for SHAP value computation. To use all samples, set max_samples=200 when initializing the masker.
+PermutationExplainer explainer:  10%|█         | 26/250 [00:00<?, ?it/s]PermutationExplainer explainer:  12%|█▏        | 29/250 [00:10<00:11, 19.07it/s]PermutationExplainer explainer:  12%|█▏        | 31/250 [00:10<00:14, 15.15it/s]PermutationExplainer explainer:  13%|█▎        | 33/250 [00:10<00:16, 12.89it/s]PermutationExplainer explainer:  14%|█▍        | 35/250 [00:10<00:17, 12.26it/s]PermutationExplainer explainer:  15%|█▍        | 37/250 [00:10<00:18, 11.80it/s]PermutationExplainer explainer:  16%|█▌        | 39/250 [00:11<00:18, 11.59it/s]PermutationExplainer explainer:  16%|█▋        | 41/250 [00:11<00:18, 11.46it/s]PermutationExplainer explainer:  17%|█▋        | 43/250 [00:11<00:18, 11.33it/s]PermutationExplainer explainer:  18%|█▊        | 45/250 [00:11<00:17, 11.41it/s]PermutationExplainer explainer:  19%|█▉        | 47/250 [00:11<00:17, 11.52it/s]PermutationExplainer explainer:  20%|█▉        | 49/250 [00:11<00:17, 11.49it/s]PermutationExplainer explainer:  20%|██        | 51/250 [00:12<00:17, 11.39it/s]PermutationExplainer explainer:  21%|██        | 53/250 [00:12<00:17, 11.46it/s]PermutationExplainer explainer:  22%|██▏       | 55/250 [00:12<00:16, 11.50it/s]PermutationExplainer explainer:  23%|██▎       | 57/250 [00:12<00:16, 11.77it/s]PermutationExplainer explainer:  24%|██▎       | 59/250 [00:12<00:16, 11.76it/s]PermutationExplainer explainer:  24%|██▍       | 61/250 [00:12<00:16, 11.71it/s]PermutationExplainer explainer:  25%|██▌       | 63/250 [00:13<00:15, 11.75it/s]PermutationExplainer explainer:  26%|██▌       | 65/250 [00:13<00:15, 11.94it/s]PermutationExplainer explainer:  27%|██▋       | 67/250 [00:13<00:15, 11.79it/s]PermutationExplainer explainer:  28%|██▊       | 69/250 [00:13<00:15, 11.86it/s]PermutationExplainer explainer:  28%|██▊       | 71/250 [00:13<00:15, 11.67it/s]PermutationExplainer explainer:  29%|██▉       | 73/250 [00:13<00:15, 11.61it/s]PermutationExplainer explainer:  30%|███       | 75/250 [00:14<00:14, 12.00it/s]PermutationExplainer explainer:  31%|███       | 77/250 [00:14<00:14, 11.95it/s]PermutationExplainer explainer:  32%|███▏      | 79/250 [00:14<00:14, 12.02it/s]PermutationExplainer explainer:  32%|███▏      | 81/250 [00:14<00:14, 11.71it/s]PermutationExplainer explainer:  33%|███▎      | 83/250 [00:14<00:14, 11.54it/s]PermutationExplainer explainer:  34%|███▍      | 85/250 [00:15<00:14, 11.72it/s]PermutationExplainer explainer:  35%|███▍      | 87/250 [00:15<00:13, 11.96it/s]PermutationExplainer explainer:  36%|███▌      | 89/250 [00:15<00:13, 12.07it/s]PermutationExplainer explainer:  36%|███▋      | 91/250 [00:15<00:13, 11.66it/s]PermutationExplainer explainer:  37%|███▋      | 93/250 [00:15<00:13, 11.67it/s]PermutationExplainer explainer:  38%|███▊      | 95/250 [00:15<00:13, 11.70it/s]PermutationExplainer explainer:  39%|███▉      | 97/250 [00:16<00:12, 11.89it/s]PermutationExplainer explainer:  40%|███▉      | 99/250 [00:16<00:12, 11.90it/s]PermutationExplainer explainer:  40%|████      | 101/250 [00:16<00:12, 11.75it/s]PermutationExplainer explainer:  41%|████      | 103/250 [00:16<00:12, 11.80it/s]PermutationExplainer explainer:  42%|████▏     | 105/250 [00:16<00:12, 11.95it/s]PermutationExplainer explainer:  43%|████▎     | 107/250 [00:16<00:11, 12.06it/s]PermutationExplainer explainer:  44%|████▎     | 109/250 [00:17<00:11, 11.95it/s]PermutationExplainer explainer:  44%|████▍     | 111/250 [00:17<00:11, 11.93it/s]PermutationExplainer explainer:  45%|████▌     | 113/250 [00:17<00:11, 12.08it/s]PermutationExplainer explainer:  46%|████▌     | 115/250 [00:17<00:11, 11.94it/s]PermutationExplainer explainer:  47%|████▋     | 117/250 [00:17<00:11, 11.87it/s]PermutationExplainer explainer:  48%|████▊     | 119/250 [00:17<00:11, 11.72it/s]PermutationExplainer explainer:  48%|████▊     | 121/250 [00:18<00:10, 11.80it/s]PermutationExplainer explainer:  49%|████▉     | 123/250 [00:18<00:10, 11.82it/s]PermutationExplainer explainer:  50%|█████     | 125/250 [00:18<00:10, 12.00it/s]PermutationExplainer explainer:  51%|█████     | 127/250 [00:18<00:10, 11.93it/s]PermutationExplainer explainer:  52%|█████▏    | 129/250 [00:18<00:10, 12.04it/s]PermutationExplainer explainer:  52%|█████▏    | 131/250 [00:18<00:09, 12.13it/s]PermutationExplainer explainer:  53%|█████▎    | 133/250 [00:19<00:09, 12.28it/s]PermutationExplainer explainer:  54%|█████▍    | 135/250 [00:19<00:09, 12.16it/s]PermutationExplainer explainer:  55%|█████▍    | 137/250 [00:19<00:09, 11.84it/s]PermutationExplainer explainer:  56%|█████▌    | 139/250 [00:19<00:09, 11.74it/s]PermutationExplainer explainer:  56%|█████▋    | 141/250 [00:19<00:09, 11.71it/s]PermutationExplainer explainer:  57%|█████▋    | 143/250 [00:19<00:09, 11.69it/s]PermutationExplainer explainer:  58%|█████▊    | 145/250 [00:20<00:08, 11.76it/s]PermutationExplainer explainer:  59%|█████▉    | 147/250 [00:20<00:08, 11.72it/s]PermutationExplainer explainer:  60%|█████▉    | 149/250 [00:20<00:08, 11.67it/s]PermutationExplainer explainer:  60%|██████    | 151/250 [00:20<00:08, 11.45it/s]PermutationExplainer explainer:  61%|██████    | 153/250 [00:20<00:08, 11.73it/s]PermutationExplainer explainer:  62%|██████▏   | 155/250 [00:20<00:07, 12.10it/s]PermutationExplainer explainer:  63%|██████▎   | 157/250 [00:21<00:07, 11.82it/s]PermutationExplainer explainer:  64%|██████▎   | 159/250 [00:21<00:07, 11.86it/s]PermutationExplainer explainer:  64%|██████▍   | 161/250 [00:21<00:07, 11.68it/s]PermutationExplainer explainer:  65%|██████▌   | 163/250 [00:21<00:07, 11.72it/s]PermutationExplainer explainer:  66%|██████▌   | 165/250 [00:21<00:07, 11.96it/s]PermutationExplainer explainer:  67%|██████▋   | 167/250 [00:21<00:07, 11.72it/s]PermutationExplainer explainer:  68%|██████▊   | 169/250 [00:22<00:06, 11.80it/s]PermutationExplainer explainer:  68%|██████▊   | 171/250 [00:22<00:06, 11.96it/s]PermutationExplainer explainer:  69%|██████▉   | 173/250 [00:22<00:06, 12.17it/s]PermutationExplainer explainer:  70%|███████   | 175/250 [00:22<00:06, 11.92it/s]PermutationExplainer explainer:  71%|███████   | 177/250 [00:22<00:06, 11.68it/s]PermutationExplainer explainer:  72%|███████▏  | 179/250 [00:22<00:05, 11.84it/s]PermutationExplainer explainer:  72%|███████▏  | 181/250 [00:23<00:05, 11.79it/s]PermutationExplainer explainer:  73%|███████▎  | 183/250 [00:23<00:05, 11.83it/s]PermutationExplainer explainer:  74%|███████▍  | 185/250 [00:23<00:05, 11.68it/s]PermutationExplainer explainer:  75%|███████▍  | 187/250 [00:23<00:05, 11.48it/s]PermutationExplainer explainer:  76%|███████▌  | 189/250 [00:23<00:05, 11.83it/s]PermutationExplainer explainer:  76%|███████▋  | 191/250 [00:23<00:04, 11.96it/s]PermutationExplainer explainer:  77%|███████▋  | 193/250 [00:24<00:04, 11.73it/s]PermutationExplainer explainer:  78%|███████▊  | 195/250 [00:24<00:04, 11.91it/s]PermutationExplainer explainer:  79%|███████▉  | 197/250 [00:24<00:04, 11.91it/s]PermutationExplainer explainer:  80%|███████▉  | 199/250 [00:24<00:04, 11.94it/s]PermutationExplainer explainer:  80%|████████  | 201/250 [00:24<00:04, 11.91it/s]PermutationExplainer explainer:  81%|████████  | 203/250 [00:24<00:03, 11.77it/s]PermutationExplainer explainer:  82%|████████▏ | 205/250 [00:25<00:03, 11.88it/s]PermutationExplainer explainer:  83%|████████▎ | 207/250 [00:25<00:03, 11.98it/s]PermutationExplainer explainer:  84%|████████▎ | 209/250 [00:25<00:03, 11.83it/s]PermutationExplainer explainer:  84%|████████▍ | 211/250 [00:25<00:03, 11.98it/s]PermutationExplainer explainer:  85%|████████▌ | 213/250 [00:25<00:03, 11.75it/s]PermutationExplainer explainer:  86%|████████▌ | 215/250 [00:25<00:03, 11.65it/s]PermutationExplainer explainer:  87%|████████▋ | 217/250 [00:26<00:02, 11.71it/s]PermutationExplainer explainer:  88%|████████▊ | 219/250 [00:26<00:02, 11.81it/s]PermutationExplainer explainer:  88%|████████▊ | 221/250 [00:26<00:02, 12.00it/s]PermutationExplainer explainer:  89%|████████▉ | 223/250 [00:26<00:02, 11.84it/s]PermutationExplainer explainer:  90%|█████████ | 225/250 [00:26<00:02, 11.67it/s]PermutationExplainer explainer:  91%|█████████ | 227/250 [00:27<00:01, 11.62it/s]PermutationExplainer explainer:  92%|█████████▏| 229/250 [00:27<00:01, 11.73it/s]PermutationExplainer explainer:  92%|█████████▏| 231/250 [00:27<00:01, 11.83it/s]PermutationExplainer explainer:  93%|█████████▎| 233/250 [00:27<00:01, 11.69it/s]PermutationExplainer explainer:  94%|█████████▍| 235/250 [00:27<00:01, 11.89it/s]PermutationExplainer explainer:  95%|█████████▍| 237/250 [00:27<00:01, 11.57it/s]PermutationExplainer explainer:  96%|█████████▌| 239/250 [00:28<00:00, 11.74it/s]PermutationExplainer explainer:  96%|█████████▋| 241/250 [00:28<00:00, 11.73it/s]PermutationExplainer explainer:  97%|█████████▋| 243/250 [00:28<00:00, 11.69it/s]PermutationExplainer explainer:  98%|█████████▊| 245/250 [00:28<00:00, 11.85it/s]PermutationExplainer explainer:  99%|█████████▉| 247/250 [00:28<00:00, 11.84it/s]PermutationExplainer explainer: 100%|█████████▉| 249/250 [00:28<00:00, 11.61it/s]PermutationExplainer explainer: 251it [00:29, 11.57it/s]                         PermutationExplainer explainer: 251it [00:29,  7.75it/s]
+Saved research outputs to results/research_horizon_ensemble_main
+uments/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_43d285a9471e4c919b4f29914b4468a0: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_d44c722b96734d18b311f54150110c0e_f836659cc39b4dad8a81030f23b23608: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_36cc6e67ee344b708c672f7a48c4f1e6_a53bb004864a4844bd7700d5ce19f1ca: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_c42837abf16b454a982d3d3b4aa965bd_ff619ad7a78849bda1c98006ba1052cd: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_27d018819856474e95def75f4175ac8f_9d67c8033a684bd69c6878e171c3fc0f: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_c0ea4e2f25d34eaa8e649ad44dae0a17: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_a8b47d03a63540b2ad9341fc58eaea7c_36bffc1250664354893d882be9455901: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_1b0497cc2a4c42d0ac425524635d7c05_19b6698ea0a24a4b97c289d082db8591: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_0ae09067de6b4bde9ffde8fa4eb3e545_504f9034764d4019a683e262032cbd6a: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_57e87fb67b49429f9701366ea217bda6_13ce9ac8d51f4fc297322d3441344993: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_0275ae7c302848c3acc7ba88f78e3a73: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_a8cdd5882a71401ab92b4a9285d09419_2b92895c437a4686902ab7dd756909b7: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_eadfd1133bd34ae09680382f03267746_77b97318bccc482c8007e33ff6097d25: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_df26810dfc744706b1365cdbfb71fffd_4190d6ff942d4502872611d8d5b959c5: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_fecd8d8b75ab4610a1a972008228af13_6e184162954a440f90fea71f8abba96f: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_891db98fb58d4f6a97d05f396d92c773: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_3ea3fcf886cf45479cc7483b271e954a_afb730f6a27b4c51b5905a2c77294674: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_ac80250748ec47379e4f4f3b9d9e277b_985cc63d9daa4cecabed6f517ebaa145: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_dbdcd67e02d14bcd82d310e3cbfa10b3_1e521cf00776465489dbc37cc45c089f: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_fe70b268eb7d480bac367db3b06d1d8a_db9a70c4bd1844259530bcbaa4f82a83: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_4384898c5c9c4b61ba8ce93897dcaa34: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_3287cb43857045b28718151eae61db1f_7c9dcaa93f964e879be4d4c0a6136f44: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_277e69e26fa64f899700b1818e985035_a1236259b60e493b8915bd9048544dc2: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_40c2adb38aa34cd38ff51eaf3651740b_d9c31d84719d438a8077b6b628cd8cc7: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_1788a6188f494b9da315cb20717c6e63_f640f6c3cd0c4e498423bc95e245c1f3: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_993869dbc0d549c981afdaad9f3299e9: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_d6d7e4ea70a34c2ba168069ea2aafa0a_2b235306e5204a7e99077893cc1fdcca: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_408538ae094f4915904552a21b2e5a64_4c760fd7d23441849c417348721e6875: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_98faf40d557a4f3b995ce5a24761e2d2_a1245897f7ea4ca494904335bdc8967a: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_6a29aa91ab1546c8bf07ec8b71ab8b8a_b536959dd61e40de98a6df181d127141: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_6906f82259794b9c8ac375b07343173a: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_1a6fd0b194564eee9f78e6dc6d1fbe7a_15be4d97132e446caf86ca834f571af0: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_36e4aa72cd01462cab15b4a7be672bd3_4f3722d7e7884209a4cd019cda4051ce: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_53b2a34b2ec34efb8ec7114f567c97ad_b2d63898d0dc4f86943d3bcb9f70debf: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_32f257c6ba474676a9b9a57c10be4728_fb4d355789284920a9eef7c9f18c0e11: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_ac98d12ec3324332b09f37f0de1c2195: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_74c95dab13b5452ca2d36e9e16075083_d66323ecd767417e88aa2f57a318c0ff: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_7ceec3ccdded4100a8d646209bc8c293_07c9ba5083fb4d55b0a145672a9466a1: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_136fb78ba9604dd18728d42fba382fd3_99f1230ac13d4deba71b7176b4c45cb0: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_1914cdc4c6094b7f9ee3e5bee802ddc0_611d6cfd242b40f986a61bda0fc4104b: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_6fbc34fa8f9944b28180d9a5083e1e3e: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_58323ec4bcea4b7f946a86d9d78c114c_41b18f022cb242e983bd923d841de666: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_8500a0ad72a64929ac8eb964a4323e8d_9b7aa63482e9461193cb359794380543: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_901e882be7894f1596b2e4d615e7b569_832560835e29457bbedf3881697dbbd7: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_c7c7db509f9d4cd793dd210dca0d00e1_6443abbe81054a3d8a7745baf195ea23: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_2f47127c0fdf48feb25b204e8c0a8b86: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_4f23d95c4a90434e9d55290e54280648_fd8d934f982a4419bb9bb0334f94127c: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_940de16edad74f14868cb696fe25eb12_8cf3de85ac6f406baa03151eb5ef11a2: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_1857af45eaa74fa191acfebaa334c0c0_a91218ed8cdd46da9bd4be66add7a15c: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_fb8ae87c6b894d1c90849a74c3c45135_4832cd0dc8c44444867965150a29d056: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_1760c9f9a8f74788b10becf0826e65a0: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_10302b8ea6ad4dc7ad2d04e4aeca8b1b_c673f308439f41b2bde87f08864faba6: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_8121f8846939401b8a09916ff10a58ae_3ee39cee5e2c434a9ba35a6647c68b70: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_a2efcca0bcb2420bafd8783b470bf7f3_8650ed4ee58b413a84967cb90715fc0a: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_b0de4265a0794df0bddf4a8532c87168_3643a5b7187845ca982fa225dd63a85a: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_5ed23cf812214322a3c3fd3e1750683e: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_a6b650837c234a1289392b8fc14b09da_1368d6bf055c434bb781b7edbe4dad52: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_49226c5100c84306b91b28ace71755fa_37442c5844f8453c932c86bb12b887a6: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_aa6589cc77db437b88603b3fd1e212c7_1eee180765a44efa9dfe4eec1344a828: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_c28f8d02a0e34f8f9b4d1ca45d619ef4_f8cc3846363b4230940e8d1872b54584: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_38e65c8bb7994f36a15d0092033728fd: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_f7ee18b0ee8445d69bd460e7f17426a1_f0a896bf7eb14638911993b107871d4c: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_5f8517d3c7014cadb5ddcaccdbf6b19b_34602def1a2340789838635e66b38d52: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_0de4b58323804e38b513ef373d59fb0d_1388787c30ef457ea617f5dcaf1efa11: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_6530d783cda5484c82c4050f01620f2b_21bfa7e92b1d480287d0da9cab03d7f4: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_a5025bd9da6f4966afba0f333b3d4245: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_8d1d8dbba0b148f3b75fe326addf2879_21efe1da460846f18ae550c91d961fa9: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_6d9e9d821da448e0ac43ec98f593018b_ca22dfa633374b84b7c2d15146978ef5: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_20080b9028444eea8527bbf49d85c31b_44fbf93310114d7888373204fe0b85b0: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_c43671b64feb46eeb96f4563e8af6881_94dc5627ab3d4072acc09d99e03ffbda: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_0d878f4917f047f195f5a3d20b10b376: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_fd5fd1143e754176855d7c1c98e8cb0f_fcf29abf76af4e2b8cda7fac652287f9: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_1e19dd6ab0284b1e9891ef7fe5c25cdb_1d14573cfb3a4be5b418ffe87dee3f52: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_bd45641f30f14f18a1945126ccf7d10a_9328479661f44c2584ab1c38ab65c844: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_7a1722cfa016471989afb5805cee49cc_35849aefb20740d292215c66a98c93db: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_4ff94f53bb3b4bd6bf0ad96237dc1cc9: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_d1f42c249c75469086a499b812a10de5_1b11290274a140eda2044665269875c3: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_a144be6ccf98404bab65942b3642f15a_1ed6a7723c604b7aa0bd14e082586874: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_65accb7e180b4293a3892d38d3bcc2ff_a80b642693be44ebb3fd23eff9a920c1: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_30b35b781b00444a9d605c85c7c3a1e2_0c9fed28feec486891566da1c9d08c45: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_3b502eb3437e4c5b860b630eed5506cd: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_5e98cab08ef049f5ae54b60c998be2c9_841f2d1c8035491a9d5e8fb4c9c88e94: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_4c6ed51ad053481488cd0f8ab52d8bcf_8ee976d781a7430cb230309575979673: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_e7fe2600e6c4499999b97b465f98c1f8_4ea42a663f2a4d33a7a28d81e37f877f: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_15e6d47b5008440ba431cb16cbac7781_34f86b8c684247eabeda34b4928793b0: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_03a84d9606154668b8b65fdc7ee5923e: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_45d1941a8e4743a4b747702935bccf1d_6560d8a90bee49f8860882d5fb0d1b13: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_1956828f31564a8fb9b38cba101f0e80_094d8b7385364cf68c0ef44e55484504: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_2340df8af2ee44a6853e7475d5bfb9ba_76766f0fdf89458685928f1335460535: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_76c0122fc8e34aa9953a1a4a21f0e3ce_a0e24dfe594b4f77b94a0e70c2bc1035: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_4e12a5835cd748d393ef6dbcb8abd6fe: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_5c33ea213960462bac76d82ad156eb34_d308dba06be1448aa8b5ad2663c4cc13: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_70a5a28fdcbd474a8776af93f67664a0_acc7f90eb918450f82dc8580a06b715a: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_eb50ebd169024430b905ec965931a64a_02eaba005c2942e88cd64761ec4618ce: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_9a6ebf8ba4dd4a97b2edeeaed43e1306_c7d089a7458c406293d4a97f696a6202: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_281a3277d5994deb8cbdfb536d3ddc36: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_2432b4d7f9e54d479b35c02a14991cc5_b5b23d5b7bd643ee9d8756d9a33fe6e0: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_a504afd31fec4061b0702cc212e99825_280c5e65a3f54cba958df056cb63304f: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_805e5daa4f764e92a44cc3de067c40a4_e783f60577604a37819d18777c342043: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_44932bdcfcfc469f95de8fb0a8a97a87_40fd9f8e0a8846a9adbb930d6a570ab7: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_79c47fc1371d48a8a024a0ba3ecaa01c: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_048e3c69a67f4bdc9f4153139e84d09f_7bc2bb5079104b5eace42dd3b591a501: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_d2c9ced9536843239a1a07158523bb37_5cf84d2450c4435b92a26f80cac53a84: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_f973ed1e50514a1686a2db0b3fdcb5f6_c33484c00be9442cb81d3c10d797ce4e: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_e7ce036b93f84cccbc91af0e424aa94a_604f858b82d64d089b90e902bccdc49a: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_b3a0a17588274888812a5fb6f3a63e61: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_49ecaf609cb34620a864f041753f7c2f_39c3af35522e4f1e94a41401a21c9525: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_d049bb3211974d3e877049ab73fea2a8_756142512b9a441193be89a792bf866c: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_5a7197e1522b4078a584a08cdf0fc3aa_afa7c0e6ca0142bfb68b28857194fd4e: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_a85491f79ee64acfbd586f51e668fc7a_21aa4211e14342b6b84647b6d9680fa5: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_47996b91d2984c809dbe509993d832ec: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_bb0e22439b2346b88ba7b2defedb1d07_00cfe721160941cba472f6d243465a48: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_53778870584e45e19444bb8ebb59407e_82b6031ddfc44da6ae778cec6de323fe: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_20c049a76eac489c849a8c5fcbb57554_9befdbfbf5804d76a49e57d07d0a30ff: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_8de33f92e040483e9890ae239d57b2e6_bde59e2c82e746d29502a2af6c7b0b1d: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_4d4dd8b925294c02886b13b9d61f1c56: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_a02db317a44a47ccbcef591f9fbc0b8c_930f023ce8234dc4a6644271a8aab37f: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_379500fe0a87428bb4bfa4b42a022a71_ab0451548b4d49f59abd7440830fc126: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_75699729a60c4d8fa78afc96eafdff87_564e54e928b04541a3f7b4c0ec2c1425: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_d12dd4487d594b4cb0b4e1e6cb7fbc7a_38309ec4276d457498de1edb199e48b5: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_52b8e75592924ae9bac554c839bd45ca_43412083f2af4f5d97f7fda923d3ee6f: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_91cd4418acad49f5b920683f2621bbc7_9c22339595c74925b7a3d9dd9ab51445: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_1723b04d00f2413c81508e97c98805ac_010412d418ad40908a58259a3a178170: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")
+/Users/hungdn210/Documents/master_dissertation/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:375: UserWarning: resource_tracker: /var/folders/8j/cdb0m6bs6cb_6cwxfw8zyyph0000gn/T/joblib_memmapping_folder_28233_9fba3de4a2294a2b9da491698b0dd2b7_fe6b7ca3ae4647a6a4da813c048815e6: FileNotFoundError(2, 'No such file or directory')
+  warnings.warn(f"resource_tracker: {name}: {e!r}")

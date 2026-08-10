@@ -1,0 +1,30 @@
+{
+  "data": "data/raw/american_bankruptcy_clean.csv",
+  "output_dir": "results/research_horizon_ensemble_main",
+  "models": [
+    "logistic_regression",
+    "elastic_net_logistic",
+    "random_forest",
+    "gradient_boosting",
+    "hist_gradient_boosting"
+  ],
+  "feature_blocks": [
+    "raw_ratios_temporal",
+    "full_macro"
+  ],
+  "horizons": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "runs": 10,
+  "estimators": 100,
+  "seed": 42,
+  "max_horizon": 5,
+  "false_negative_cost": 10.0,
+  "generated_at": "2026-07-26T21:44:48",
+  "censoring": "naive",
+  "origin_split": "legacy"
+}

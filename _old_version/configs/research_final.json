@@ -1,0 +1,15 @@
+{
+  "description": "Heavy final benchmark target for dissertation/paper results.",
+  "command": "run",
+  "data": "data/raw/american_bankruptcy_clean.csv",
+  "models": "research20",
+  "feature_blocks": "raw,raw_ratios,raw_ratios_temporal,raw_ratios_temporal_industry,full_macro",
+  "label_strategies": "main",
+  "horizons": "1,2,3,4,5",
+  "runs": 100,
+  "estimators": 500,
+  "output_dir": "results/research_horizon_ensemble_final",
+  "n_jobs": 4,
+  "resume_supported": true
+}
+

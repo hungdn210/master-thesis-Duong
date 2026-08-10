@@ -1,0 +1,14 @@
+{
+  "description": "Fast smoke test for the modular research pipeline.",
+  "command": "run",
+  "data": "data/raw/american_bankruptcy_clean.csv",
+  "models": "logistic_regression,random_forest,xgboost",
+  "feature_blocks": "raw,raw_ratios",
+  "label_strategies": "main",
+  "horizons": "1,2",
+  "runs": 1,
+  "estimators": 10,
+  "output_dir": "results/research_smoke",
+  "n_jobs": 2
+}
+

@@ -1,0 +1,14 @@
+{
+  "actual_survival_rows": 500,
+  "expected_survival_rows": 500,
+  "all_survival_rows_complete": true,
+  "runs_per_model_block_horizon_min": 10,
+  "runs_per_model_block_horizon_max": 10,
+  "validation_pr_auc_nan": 0,
+  "test_pr_auc_nan": 0,
+  "test_roc_auc_nan": 0,
+  "test_topk_metric_nan": 0,
+  "survival_leaderboard_rows": 50,
+  "survival_leaderboard_nan": 0,
+  "table_survival_roc_file_exists": true
+}

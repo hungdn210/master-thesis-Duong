@@ -1,0 +1,6 @@
+[cost h=1] refitting catboost on raw_ratios x 10 runs
+[cost h=2] refitting catboost on raw x 10 runs
+[cost h=3] refitting hist_gradient_boosting on full_macro x 10 runs
+[cost h=4] refitting hist_gradient_boosting on full_macro x 10 runs
+[cost h=5] refitting gradient_boosting on raw_ratios_temporal_industry x 10 runs
+Saved cost analysis to results/research_horizon_ensemble_main/dissertation/cost_analysis

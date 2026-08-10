@@ -1,0 +1,6 @@
+horizon,classical_model,classical_block,classical_roc,classical_ci,ensemble_model,ensemble_roc,ensemble_ci,deep_model,deep_roc,deep_ci,classical_vs_deep,survival_model,survival_block,survival_roc,survival_ci,survival_minus_classical_roc
+1,catboost,raw_ratios,0.823,"[0.813,0.832]",weighted_soft_voting,0.828,"[0.821,0.835]",gru,0.665,"[0.596,0.734]",A>B (sig),gradient_boosting,raw_ratios_temporal,0.811,"[0.800,0.822]",-0.012
+2,catboost,raw,0.804,"[0.798,0.810]",weighted_soft_voting,0.761,"[0.743,0.779]",gru,0.655,"[0.606,0.704]",A>B (sig),gradient_boosting,raw_ratios_temporal,0.804,"[0.797,0.811]",0.0
+3,gradient_boosting,raw_ratios_temporal_industry,0.716,"[0.705,0.728]",rank_averaging,0.734,"[0.725,0.743]",gru,0.637,"[0.600,0.674]",A>B (sig),gradient_boosting,raw_ratios_temporal,0.787,"[0.780,0.795]",0.071
+4,gradient_boosting,raw_ratios_temporal_industry,0.719,"[0.712,0.726]",weighted_soft_voting,0.745,"[0.735,0.754]",gru,0.622,"[0.587,0.656]",A>B (sig),random_forest,raw_ratios_temporal,0.78,"[0.774,0.786]",0.061
+5,catboost,raw_ratios_temporal_industry,0.711,"[0.705,0.717]",weighted_soft_voting,0.724,"[0.717,0.731]",lstm,0.605,"[0.577,0.633]",A>B (sig),random_forest,raw_ratios_temporal,0.763,"[0.758,0.767]",0.052
